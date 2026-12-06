@@ -1,14 +1,23 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 
-@Component({
-  imports: [RouterOutlet],
-  selector: 'app-root',
-  styles: [],
-  template: `
-    <h1>Hello, {{ title() }}</h1>
+import { Header } from './components/header/header';
 
-    <router-outlet />
+
+@Component({
+  imports: [RouterOutlet, Header],
+  selector: 'app-root',
+  styles: [`
+  main{ 
+    padding: 16px;
+  }
+`],
+  template: `
+    <app-header />
+    
+    <main>
+    <router-outlet />  
+    </main>
   `,
 })
 export class App {

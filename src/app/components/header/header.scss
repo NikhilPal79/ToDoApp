@@ -1,0 +1,42 @@
+header{
+    display: flex;
+    padding-inline-start: 16px;
+    padding-block: 20px;
+    background-color: #d1b6b6;
+    color: red;
+    align-items: center;
+    justify-content: space-between;
+
+    nav{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+
+        
+        >span{
+                cursor: pointer;
+                &:hover{
+                    background-color: #c1c1c1;
+                }
+            }
+        
+
+        ul{
+            display: flex;
+            list-style-type: none;
+            gap: 10px;
+
+            li{
+                cursor: pointer;
+                padding: 5px 10px;
+                border-radius: 5px;
+
+                &:hover{
+                    background-color: #c1c1c1;
+                }
+            }
+        }
+    }
+
+}
